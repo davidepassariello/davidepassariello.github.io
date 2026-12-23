@@ -1,0 +1,76 @@
+/* Additions for the GLAM Phishing Awareness Simulator project card. */
+.visual-glam {
+  display: grid;
+  grid-template-rows: auto auto;
+  align-content: center;
+  gap: 12px;
+  padding: 18px;
+  background: radial-gradient(circle at 75% 15%, #24475a, #122537 58%, #0b1826);
+}
+.visual-glam > .glam-main {
+  width: 100%;
+  height: auto;
+  max-height: 290px;
+  object-fit: contain;
+  object-position: center;
+  border: 1px solid #6c8490;
+  border-radius: 8px;
+  background: #f4f6f8;
+  box-shadow: 0 18px 38px #02091299;
+}
+.visual-glam .glam-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 9px;
+  margin: 0;
+}
+.glam-gallery a {
+  min-width: 0;
+  overflow: hidden;
+  display: block;
+  border: 1px solid #35495b;
+  border-radius: 8px;
+  background: #17283a;
+  transition: border-color .2s, transform .2s;
+}
+.glam-gallery a:hover {
+  border-color: #82e5d6;
+  transform: translateY(-2px);
+}
+.glam-gallery img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: contain;
+  object-position: center;
+  background: #f4f6f8;
+}
+.glam-gallery span {
+  display: block;
+  padding: 7px 9px;
+  color: #b8cbd7;
+  font-size: 10px;
+  line-height: 1.4;
+  font-weight: 650;
+}
+.glam-note {
+  margin: 13px 0 0;
+  padding-left: 11px;
+  border-left: 2px solid #5cc9b9;
+  color: #8fa6b8;
+  font-size: 11px;
+  line-height: 1.6;
+}
+@media (max-width: 720px) {
+  .visual-glam { padding: 12px; gap: 8px; }
+  .visual-glam > .glam-main { max-height: 230px; }
+  .visual-glam .glam-gallery { gap: 7px; }
+  .glam-gallery span { font-size: 9px; padding: 6px 7px; }
+  /* Let the feature card grow so the complete gallery remains visible. */
+  .project-feature .project-visual.visual-glam {
+    height: auto;
+    min-height: 0;
+    overflow: visible;
+  }
+  .visual-glam > .glam-main { max-height: 220px; }
+  .visual-glam .glam-gallery img { max-height: 130px; }
+}
