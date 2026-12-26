@@ -73,3 +73,35 @@
   .visual-glam > .glam-main { max-height: 220px; }
   .visual-glam .glam-gallery img { max-height: 130px; }
 }
+
+/* Make the live demo link and its access password easy to spot. */
+.glam-actions {
+  margin-top: 20px;
+}
+.glam-access {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 16px 0 0;
+  padding: 12px 15px;
+  border: 1px solid #3b6d70;
+  border-radius: 8px;
+  background: rgba(21, 59, 64, .55);
+  color: #d5f1ee;
+  font-size: 13px;
+  font-weight: 750;
+}
+.glam-access code {
+  color: #b5f7ec;
+  font-size: 15px;
+  font-weight: 850;
+  letter-spacing: .02em;
+}
+@media (max-width: 720px) {
+  .glam-access {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 4px;
+  }
+}
