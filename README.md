@@ -23,4 +23,4 @@ No build step or external JavaScript libraries are required.
 
 ## Notes
 
-The GLAM Phishing Awareness Simulator is an academic, non-commercial research prototype. Its README documents local frontend setup, external backend dependencies and reproduction limitations. The public portfolio publishes the recruiter access password for the password-protected hosted demo (`test.prototipo`). The direct demo URL can be requested through the contact link on the [GLAM project card](https://davidepassariello.github.io/#glam-simulator). No API credentials, service-role keys or database secrets are published.
+The GLAM Phishing Awareness Simulator is an academic, non-commercial research prototype. Open the [live demo](https://slip-spoof-23292241.figma.site/) using the password `test.prototipo`. The password is for this demonstration only; it is not an API key or a backend credential. No API credentials, service-role keys or database secrets are published.
