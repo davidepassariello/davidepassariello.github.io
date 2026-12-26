@@ -24,18 +24,17 @@
   gap: 9px;
   margin: 0;
 }
-.glam-gallery a {
+.glam-gallery .glam-preview {
   min-width: 0;
+  cursor: default;
   overflow: hidden;
   display: block;
   border: 1px solid #35495b;
   border-radius: 8px;
   background: #17283a;
-  transition: border-color .2s, transform .2s;
 }
-.glam-gallery a:hover {
-  border-color: #82e5d6;
-  transform: translateY(-2px);
+.glam-gallery .glam-preview:hover {
+  border-color: #35495b;
 }
 .glam-gallery img {
   width: 100%;
